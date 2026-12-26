@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-sdk tools:overrideLibrary="com.google.android.material, androidx.activity, androidx.activity.ktx, androidx.lifecycle, androidx.lifecycle.viewmodel, androidx.lifecycle.livedata, androidx.savedstate, androidx.core, androidx.core.ktx, androidx.appcompat, androidx.room, androidx.room.ktx, androidx.room.runtime, androidx.navigationevent, androidx.work, androidx.sqlite, androidx.sqlite.db, androidx.sqlite.db.framework, androidx.sqlite.framework, androidx.tracing, androidx.annotation, androidx.startup, androidx.concurrent, androidx.versionedparcelable, androidx.interpolator, androidx.vectordrawable, androidx.vectordrawable.animated, androidx.fragment, androidx.cardview, androidx.recyclerview, androidx.viewpager2, androidx.dynamicanimation, androidx.transition, androidx.customview" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme._4PDAUpdateChecker"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="Настройки"
+            android:parentActivityName=".MainActivity" />
+    </application>
+
+</manifest>
